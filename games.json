@@ -1,20 +1,20 @@
 [
   {
+    "id": "kinetic-noir",
+    "title": "Kinetic Noir",
+    "version": "2.0.0",
+    "updated": "2026-12-08T17:13:20.347Z",
+    "commit": "17925985699919122fadb9a44d02b8c7e4472e3e",
+    "gzipKB": 1810,
+    "cover": true
+  },
+  {
     "id": "candle-crypt",
     "title": "Candle Crypt",
     "version": "1.9.1",
     "updated": "2026-10-26T07:26:59.797Z",
     "commit": "116577b40aad2bef3c472b6631fe38840778fe34",
     "gzipKB": 384,
-    "cover": true
-  },
-  {
-    "id": "kinetic-noir",
-    "title": "Kinetic Noir",
-    "version": "1.0.0",
-    "updated": "2026-10-30T18:05:58.389Z",
-    "commit": "b5d5273849d4017295e9c043ee4a47051d52e835",
-    "gzipKB": 173,
     "cover": true
   },
   {
