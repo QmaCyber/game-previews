@@ -2,10 +2,10 @@
   {
     "id": "kinetic-noir",
     "title": "Kinetic Noir",
-    "version": "2.0.0",
-    "updated": "2026-12-08T17:13:20.347Z",
-    "commit": "17925985699919122fadb9a44d02b8c7e4472e3e",
-    "gzipKB": 1810,
+    "version": "1.10.0",
+    "updated": "2026-12-09T03:53:43.598Z",
+    "commit": "eb0934711847f9f818fcc218287370aa2fa60629",
+    "gzipKB": 2748,
     "cover": true
   },
   {
